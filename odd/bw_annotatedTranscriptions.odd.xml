@@ -233,9 +233,9 @@
                         <sch:assert test="@layer">Every dir needs a layer attribute.</sch:assert>
                         <sch:assert test="@staff">Every dir needs a staff attribute.</sch:assert>
                      </sch:rule>
-                     <sch:rule context="mei:dynam">
+                     <!--<sch:rule context="mei:dynam">
                         <sch:assert test="@place">Every dynam needs a place attribute.</sch:assert>
-                     </sch:rule>
+                     </sch:rule>-->
                      <sch:rule context="mei:fermata">
                         <sch:assert test="@place">Every fermata needs a place
                            attribute.</sch:assert>
@@ -527,11 +527,13 @@
                   <memberOf key="att.duration.ges"/>
                   <memberOf key="att.graced"/>
                   <memberOf key="att.staffIdent"/>
+                  <memberOf key="att.augmentDots"/>
                </classes>
                <content>
                   <rng:zeroOrMore>
                      <rng:choice>
                         <rng:ref name="model.noteModifierLike"/>
+                        <rng:ref name="model.transcriptionLike"/>
                      </rng:choice>
                   </rng:zeroOrMore>
                </content>
@@ -716,6 +718,7 @@
                   <memberOf key="att.labelled"/>
                   <memberOf key="model.transcriptionLike"/>
                   <memberOf key="att.geneticState"/>
+                  <memberOf key="att.linking"/>
                </classes>
                <content>
                   <rng:zeroOrMore>
@@ -744,6 +747,7 @@
                   <memberOf key="att.measure.log"/>
                   <memberOf key="att.joined"/>
                   <memberOf key="model.measureLike"/>
+                  <memberOf key="att.typed"/>
                </classes>
             </elementSpec>
 

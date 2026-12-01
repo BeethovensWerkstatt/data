@@ -60,7 +60,7 @@
             <moduleRef key="MEI.cmn" except="bend bracketSpan breath meterSigGrp mNum tupletSpan"/>
             <moduleRef key="MEI.cmnOrnaments"/>
             <moduleRef key="MEI.drama"/>
-            <moduleRef key="MEI.edittrans" include="del metaMark"/>
+            <moduleRef key="MEI.edittrans" include="del metaMark unclear"/>
             <moduleRef key="MEI.externalsymbols"/>
             <moduleRef key="MEI.facsimile"/>
             <moduleRef key="MEI.figtable" include="graphic"/>
@@ -314,6 +314,8 @@
                         <valItem ident="dot"/>
                         <valItem ident="stroke"/>
                         <valItem ident="stacc"/>
+                        <valItem ident="ten"/>
+                        <valItem ident="unstress"/>
                      </valList>
                   </attDef>
                </attList>
@@ -365,7 +367,10 @@
                         <rng:ref name="model.bwSystemLike"/>
                      </rng:oneOrMore>
                      <rng:zeroOrMore>
-                        <rng:ref name="del"/>
+                        <rng:choice>
+                           <rng:ref name="del"/>
+                           <rng:ref name="unclear"/>
+                        </rng:choice>
                      </rng:zeroOrMore>
                   </rng:group>
                </content>
@@ -535,6 +540,7 @@
                            <rng:ref name="model.controlEventLike.cmn"/>
                            <rng:ref name="model.wordLike"/>
                            <rng:ref name="model.dtControlEvents"/>
+                           <rng:ref name="unclear"/>
                         </rng:choice>
                      </rng:zeroOrMore>
                   </rng:group>
@@ -591,7 +597,7 @@
                   </rng:zeroOrMore>
                </content>
             </elementSpec>
-            
+
             <elementSpec ident="f" module="MEI.harmony" mode="change">
                <classes>
                   <memberOf key="att.id"/>
@@ -771,6 +777,7 @@
                   <memberOf key="att.xy"/>
                   <memberOf key="model.dtControlEvents"/>
                   <memberOf key="att.typography"/>
+                  <memberOf key="att.rotation"/>
                </classes>
                <constraintSpec ident="dir_start-type_attributes_required" scheme="schematron"
                   mode="delete"/>
@@ -794,6 +801,7 @@
                   <memberOf key="att.barLine.log"/>
                   <memberOf key="att.facsimile"/>
                   <memberOf key="model.dtControlEvents"/>
+                  <memberOf key="att.typed"/>
                </classes>
             </elementSpec>
 
@@ -860,6 +868,34 @@
                   mode="delete"/>
             </elementSpec>
 
+            <!--<elementSpec ident="unclear" module="MEI.edittrans" mode="change">
+               <classes mode="change">
+                  <memberOf key="att.id"/>
+                  <memberOf key="att.reasonIdent"/>
+                  <memberOf key="model.dtControlEvents"/>
+               </classes>
+               <!-\-<content>
+                  <alternate minOccurs="0" maxOccurs="unbounded">
+                     <textNode/>
+                     <classRef key="model.divLike"/>
+                     <classRef key="model.editLike"/>
+                     <classRef key="model.editTransPart"/>
+                     <classRef key="model.fLike"/>
+                     <classRef key="model.graphicPrimitiveLike"/>
+                     <classRef key="model.keyAccidLike"/>
+                     <classRef key="model.layerPart"/>
+                     <classRef key="model.milestoneLike.music"/>
+                     <classRef key="model.neumeComponentModifierLike"/>
+                     <classRef key="model.neumeModifierLike"/>
+                     <classRef key="model.neumePart"/>
+                     <classRef key="model.sectionPart"/>
+                     <classRef key="model.staffGrpLike"/>
+                     <classRef key="model.transcriptionLike"/>
+                     <elementRef key="tabDurSym"/>
+                  </alternate>
+               </content>-\->
+            </elementSpec>
+-->
             <elementSpec ident="slur" module="MEI.cmn" mode="change">
                <classes>
                   <memberOf key="att.id"/>
@@ -900,6 +936,7 @@
                   <memberOf key="att.staffIdent"/>
                   <memberOf key="att.octaveDisplacement"/>
                   <memberOf key="model.dtControlEvents"/>
+                  <memberOf key="att.extender"/>
                </classes>
                <constraintSpec ident="octave_start-_and_end-type_attributes_required"
                   scheme="schematron" mode="delete"/>
