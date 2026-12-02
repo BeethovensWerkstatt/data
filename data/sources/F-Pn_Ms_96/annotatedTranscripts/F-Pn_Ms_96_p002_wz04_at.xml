@@ -2,58 +2,42 @@
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:svg="http://www.w3.org/2000/svg" meiversion="6.0+beethovensWerkstatt" xml:id="af0e66c7b-1d20-4314-af63-98293254f4fe">
-    <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xb102e654-f17e-41cc-a857-ee8df29b9bfa">
-        <fileDesc xml:id="hdc0ea51a-fcbd-44a2-bf3e-103471241cde">
-            <titleStmt xml:id="ha00392f4-55a1-4524-bb01-7d5ebc39948f">
-                <title xml:id="h8ed4cae2-30f3-4299-aea2-c51799b52200">
-                    BnF, département Musique, MS-96
-                </title>
-                <composer xml:id="hfcc370de-6d26-4c9a-b5a5-0be6888835a4">
-                    <persName xml:id="h6ad0e5d4-0ba3-4eff-a07d-b6e3000168fc"/>
-                </composer>
-                <editor xml:id="h37d1ac86-f43d-4017-a29a-d0e6f18fe996">
-                    <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x3d2ae40e-b251-448c-a7f5-f4672997618e">
-                        Beethovens Werkstatt
-                    </corpName>
-                </editor>
-                <funder xml:id="h4dff9af3-dfe3-4f97-98bf-ac7b877fa8a0">
-                    <corpName auth.uri="http://www.adwmainz.de/" xml:id="xf7f54378-dfac-485d-8e12-006545259ffa">
-                        Akademie der Wissenschaften und der Literatur Mainz
-                    </corpName>
-                </funder>
-            </titleStmt>
-            <pubStmt xml:id="habc84482-edd0-4785-98dc-9d16396b723b"/>
-            <seriesStmt xml:id="h36f0a689-0b1f-41f7-8294-a8d4777c7d9b">
-                <title xml:id="h61b2fd05-0e12-448a-8b3f-6d808fa7db71" xml:lang="de" level="s">
-                    Skizzenbuchedition
-                </title>
-                <identifier xml:id="hefbcc9fe-019d-45e1-8450-b1181ff92cb1" auth.uri="https://beethovens-werkstatt.de/modul-4/">
-                    sk
-                </identifier>
-            </seriesStmt>
-            <sourceDesc xml:id="ha31a7904-e6c7-44bf-a655-8db97579591c">
-                <source n="1" target="../F-Pn_Ms_96.xml#g0d24068d-c616-4137-9f09-cbd04b54a45f" xml:id="xd9a3866f-a750-494a-9ddd-7eaff9084613"/>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc xml:id="hc7e9b330-3085-40cf-9da0-b7efc1e44446" class="#bw_annotated_transcript #bw_module4">
-            <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x36ff09cc-4148-487c-82cc-feee08fd9a80">
-                <application isodate="2024-5-16T10:54:34Z" version="20210200" xml:id="x2c5a9900-f05a-4eba-9333-a834635a4dc6">
-                    <name type="operating-system" xml:id="x1d8493c9-5e34-40e3-ba85-6636976fdf14">
-                        Mac OS X Mountain Lion
-                    </name>
-                </application>
-                <application type="plugin" version="4.1.0" xml:id="x98fad75e-97f1-4cfc-86de-b53fbdb886fd">
-                    <name xml:id="x7f73f418-07ce-4797-9d44-bc2a13b6ccdf">
-                        Sibelius to MEI 4 Exporter (4.1.0)
-                    </name>
-                </application>
-            </appInfo>
-            <classDecls xml:id="h74b15f09-89e4-4594-9316-89ecdf9ee925">
-                <taxonomy xml:id="h686188ec-8c1c-4ba8-b712-661dcbd6a4d2" label="availableTaxonomies">
-                    <category xml:id="document_type"/>
-                    <category xml:id="bw_observation_type"/>
-                    <category xml:id="bw_implementation_completeness"/>
-                    <!--<category xml:id="bw_monitum_category"/>
+   <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xb102e654-f17e-41cc-a857-ee8df29b9bfa">
+      <fileDesc xml:id="hdc0ea51a-fcbd-44a2-bf3e-103471241cde">
+         <titleStmt xml:id="ha00392f4-55a1-4524-bb01-7d5ebc39948f">
+            <title xml:id="h8ed4cae2-30f3-4299-aea2-c51799b52200"> BnF, département Musique, MS-96 </title>
+            <respStmt><persName role="cmp">Beethoven, Ludwig van</persName></respStmt>
+            <editor xml:id="h37d1ac86-f43d-4017-a29a-d0e6f18fe996">
+               <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x3d2ae40e-b251-448c-a7f5-f4672997618e"> Beethovens Werkstatt </corpName>
+            </editor>
+            <funder xml:id="h4dff9af3-dfe3-4f97-98bf-ac7b877fa8a0">
+               <corpName auth.uri="http://www.adwmainz.de/" xml:id="xf7f54378-dfac-485d-8e12-006545259ffa"> Akademie der Wissenschaften und der Literatur Mainz </corpName>
+            </funder>
+         </titleStmt>
+         <pubStmt xml:id="habc84482-edd0-4785-98dc-9d16396b723b"/>
+         <seriesStmt xml:id="h36f0a689-0b1f-41f7-8294-a8d4777c7d9b">
+            <title xml:id="h61b2fd05-0e12-448a-8b3f-6d808fa7db71" xml:lang="de" level="s"> Skizzenbuchedition </title>
+            <identifier xml:id="hefbcc9fe-019d-45e1-8450-b1181ff92cb1" auth.uri="https://beethovens-werkstatt.de/modul-4/"> sk </identifier>
+         </seriesStmt>
+         <sourceDesc xml:id="ha31a7904-e6c7-44bf-a655-8db97579591c">
+            <source n="1" target="../F-Pn_Ms_96.xml#g0d24068d-c616-4137-9f09-cbd04b54a45f" xml:id="xd9a3866f-a750-494a-9ddd-7eaff9084613"/>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc xml:id="hc7e9b330-3085-40cf-9da0-b7efc1e44446" class="#bw_annotated_transcript #bw_module4">
+         <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x36ff09cc-4148-487c-82cc-feee08fd9a80">
+            <application isodate="2024-5-16T10:54:34Z" version="20210200" xml:id="x2c5a9900-f05a-4eba-9333-a834635a4dc6">
+               <name type="operating-system" xml:id="x1d8493c9-5e34-40e3-ba85-6636976fdf14"> Mac OS X Mountain Lion </name>
+            </application>
+            <application type="plugin" version="4.1.0" xml:id="x98fad75e-97f1-4cfc-86de-b53fbdb886fd">
+               <name xml:id="x7f73f418-07ce-4797-9d44-bc2a13b6ccdf"> Sibelius to MEI 4 Exporter (4.1.0) </name>
+            </application>
+         </appInfo>
+         <classDecls xml:id="h74b15f09-89e4-4594-9316-89ecdf9ee925">
+            <taxonomy xml:id="h686188ec-8c1c-4ba8-b712-661dcbd6a4d2" label="availableTaxonomies">
+               <category xml:id="document_type"/>
+               <category xml:id="bw_observation_type"/>
+               <category xml:id="bw_implementation_completeness"/>
+               <!--<category xml:id="bw_monitum_category"/>
                     -->
                     <category xml:id="bw_file_type"/>
                     <category xml:id="bw_monitum_comment"/>

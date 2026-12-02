@@ -2,60 +2,42 @@
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:svg="http://www.w3.org/2000/svg" meiversion="6.0+beethovensWerkstatt" xml:id="a7de91ba2-6be4-4aab-8971-ec494e3b14a9">
-    <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xc8a25c74-3bc8-43ee-b54c-05f4b777dd4c">
-        <fileDesc xml:id="h37e16cf9-3a31-440f-977d-dfbde23aa1f2">
-            <titleStmt xml:id="h1ed9636e-1eda-4eaa-9b0f-e3d4653aa474">
-                <title xml:id="h5f4741e8-2c2d-4484-9c52-8a6b976248f3">
-                    Ludwig van Beethoven, Skizzenblatt zur Sinfonie Nr. 9 op. 125, 1. Satz, Autograph
-                </title>
-                <composer xml:id="hd33cc9bc-22ad-40bc-af91-4d2f7f4ed947">
-                    <persName xml:id="h22fce337-f525-4d5c-b1dc-b3e292e87f90">
-                        Beethoven, Ludwig van
-                    </persName>
-                </composer>
-                <editor xml:id="hb3b37e94-05bd-4470-9623-85e8e5d5959c">
-                    <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x68b796e9-7974-438c-ae4d-023f145824f4">
-                        Beethovens Werkstatt
-                    </corpName>
-                </editor>
-                <funder xml:id="h721f343b-d3f0-425f-9f4d-050a43e514bd">
-                    <corpName auth.uri="http://www.adwmainz.de/" xml:id="x5eef834c-6b5c-422e-8f5a-cb800b9dfbaa">
-                        Akademie der Wissenschaften und der Literatur Mainz
-                    </corpName>
-                </funder>
-            </titleStmt>
-            <pubStmt xml:id="h7ee7f80b-4a3e-4626-8cd2-1fd21c93c03e"/>
-            <seriesStmt xml:id="h9ab6c64d-eeac-4520-bf87-deafd65989a2">
-                <title xml:id="he0923d9b-58ab-4947-b1a2-6f5378e4d112" xml:lang="de" level="s">
-                    Skizzenbuchedition
-                </title>
-                <identifier xml:id="haad7a728-36dd-4e8e-882f-85a519cc9288" auth.uri="https://beethovens-werkstatt.de/modul-4/">
-                    sk
-                </identifier>
-            </seriesStmt>
-            <sourceDesc xml:id="h71354d12-ad9b-4f63-bb6a-0d7329696954">
-                <source n="1" target="../D-BNba_BSk_21-69.xml#g8d313ead-d7b2-45e0-a35b-3d781b688bb7" xml:id="x275dc02a-d412-47d3-b3a0-d999bb36b08a"/>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc xml:id="h9f396aeb-ed67-45d2-8039-908b78884498" class="#bw_annotated_transcript #bw_module4">
-            <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="xc24d7187-a958-4132-879a-514939998484">
-                <application isodate="2024-4-3T11:44:31Z" version="20210200" xml:id="xa67231f8-c8ab-4be7-a528-a2e53bd1c34c">
-                    <name type="operating-system" xml:id="x8e0e59fe-2177-4957-bd75-78622a7c859d">
-                        Mac OS X Mountain Lion
-                    </name>
-                </application>
-                <application type="plugin" version="4.1.0" xml:id="x6bd0c675-ea26-4961-853c-027aa745f299">
-                    <name xml:id="x01229b4d-6d61-4335-b5bb-d71646f422da">
-                        Sibelius to MEI 4 Exporter (4.1.0)
-                    </name>
-                </application>
-            </appInfo>
-            <classDecls xml:id="h0b20fe09-19f5-457d-a874-03f2ac6c337b">
-                <taxonomy xml:id="h1104bc59-48b4-4de6-8a84-681c105f507c" label="availableTaxonomies">
-                    <category xml:id="document_type"/>
-                    <category xml:id="bw_observation_type"/>
-                    <category xml:id="bw_implementation_completeness"/>
-                    <!--<category xml:id="bw_monitum_category"/>
+   <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xc8a25c74-3bc8-43ee-b54c-05f4b777dd4c">
+      <fileDesc xml:id="h37e16cf9-3a31-440f-977d-dfbde23aa1f2">
+         <titleStmt xml:id="h1ed9636e-1eda-4eaa-9b0f-e3d4653aa474">
+            <title xml:id="h5f4741e8-2c2d-4484-9c52-8a6b976248f3"> Ludwig van Beethoven, Skizzenblatt zur Sinfonie Nr. 9 op. 125, 1. Satz, Autograph </title>
+            <respStmt><persName role="cmp">Beethoven, Ludwig van</persName></respStmt>
+            <editor xml:id="hb3b37e94-05bd-4470-9623-85e8e5d5959c">
+               <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x68b796e9-7974-438c-ae4d-023f145824f4"> Beethovens Werkstatt </corpName>
+            </editor>
+            <funder xml:id="h721f343b-d3f0-425f-9f4d-050a43e514bd">
+               <corpName auth.uri="http://www.adwmainz.de/" xml:id="x5eef834c-6b5c-422e-8f5a-cb800b9dfbaa"> Akademie der Wissenschaften und der Literatur Mainz </corpName>
+            </funder>
+         </titleStmt>
+         <pubStmt xml:id="h7ee7f80b-4a3e-4626-8cd2-1fd21c93c03e"/>
+         <seriesStmt xml:id="h9ab6c64d-eeac-4520-bf87-deafd65989a2">
+            <title xml:id="he0923d9b-58ab-4947-b1a2-6f5378e4d112" xml:lang="de" level="s"> Skizzenbuchedition </title>
+            <identifier xml:id="haad7a728-36dd-4e8e-882f-85a519cc9288" auth.uri="https://beethovens-werkstatt.de/modul-4/"> sk </identifier>
+         </seriesStmt>
+         <sourceDesc xml:id="h71354d12-ad9b-4f63-bb6a-0d7329696954">
+            <source n="1" target="../D-BNba_BSk_21-69.xml#g8d313ead-d7b2-45e0-a35b-3d781b688bb7" xml:id="x275dc02a-d412-47d3-b3a0-d999bb36b08a"/>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc xml:id="h9f396aeb-ed67-45d2-8039-908b78884498" class="#bw_annotated_transcript #bw_module4">
+         <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="xc24d7187-a958-4132-879a-514939998484">
+            <application isodate="2024-4-3T11:44:31Z" version="20210200" xml:id="xa67231f8-c8ab-4be7-a528-a2e53bd1c34c">
+               <name type="operating-system" xml:id="x8e0e59fe-2177-4957-bd75-78622a7c859d"> Mac OS X Mountain Lion </name>
+            </application>
+            <application type="plugin" version="4.1.0" xml:id="x6bd0c675-ea26-4961-853c-027aa745f299">
+               <name xml:id="x01229b4d-6d61-4335-b5bb-d71646f422da"> Sibelius to MEI 4 Exporter (4.1.0) </name>
+            </application>
+         </appInfo>
+         <classDecls xml:id="h0b20fe09-19f5-457d-a874-03f2ac6c337b">
+            <taxonomy xml:id="h1104bc59-48b4-4de6-8a84-681c105f507c" label="availableTaxonomies">
+               <category xml:id="document_type"/>
+               <category xml:id="bw_observation_type"/>
+               <category xml:id="bw_implementation_completeness"/>
+               <!--<category xml:id="bw_monitum_category"/>
                     -->
                     <category xml:id="bw_file_type"/>
                     <category xml:id="bw_monitum_comment"/>
