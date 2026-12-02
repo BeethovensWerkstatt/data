@@ -23,9 +23,6 @@
             <sch:assert test="child::element()[3]/local-name() = 'sb'">The third child in the first section must be a sb.</sch:assert>
         </sch:rule>
         </sch:pattern>
-        
-    
-    
     
     <!-- <sb/> in ATs -->
     <sch:pattern id="check_pb_in_AT">
