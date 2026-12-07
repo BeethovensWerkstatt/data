@@ -2,60 +2,42 @@
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:svg="http://www.w3.org/2000/svg" meiversion="6.0+beethovensWerkstatt" xml:id="a29cfb185-491f-4434-82a3-29c313641f46">
-    <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="x59c64b7d-e799-43cd-9f20-3184ab19f88d">
-        <fileDesc xml:id="ha0f112e3-b71b-45af-b4b9-e5a1ab24c7d9">
-            <titleStmt xml:id="h3745f6c4-6abe-4b1f-83c9-53bbc9f00503">
-                <title xml:id="hac441280-c38d-4dc4-9ce5-d1ed7abc4e4a">
-                    Beethoven, Ludwig van: Sinfonien. Skizzen; d-Moll; op. 125[cover title, by Anton Gräffer:] Notirungsbuch | O | 36
-                </title>
-                <composer xml:id="h58edc35a-a0cc-407c-b368-399f7eda05c6">
-                    <persName xml:id="hcbf96124-c1f9-4daa-a3b7-3d3273c2dc4f">
-                        Beethoven, Ludwig van
-                    </persName>
-                </composer>
-                <editor xml:id="hd1a3a8cc-aaf0-4e68-93c1-d7e6b0627df0">
-                    <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="xd62f56f3-24f7-4548-ae91-2eaffde2aaf7">
-                        Beethovens Werkstatt
-                    </corpName>
-                </editor>
-                <funder xml:id="hcedd0c48-3c43-4aa0-9c3f-725a4a7f6794">
-                    <corpName auth.uri="http://www.adwmainz.de/" xml:id="x0f8eea2f-7203-4264-a2d9-a498d59877f8">
-                        Akademie der Wissenschaften und der Literatur Mainz
-                    </corpName>
-                </funder>
-            </titleStmt>
-            <pubStmt xml:id="hddff7159-ecea-470a-8c6e-4af3065ccc2e"/>
-            <seriesStmt xml:id="h125a03c8-e130-4c36-aa1a-d216f5e3a69e">
-                <title xml:id="h1f8a7305-d023-409a-ac6f-dadbed700c39" xml:lang="de" level="s">
-                    Skizzenbuchedition
-                </title>
-                <identifier xml:id="h20be8996-ad48-43fa-bb6e-461af4216747" auth.uri="https://beethovens-werkstatt.de/modul-4/">
-                    sk
-                </identifier>
-            </seriesStmt>
-            <sourceDesc xml:id="ha8eb3d2d-84a0-4ad6-92fe-9f5bf4afbd9d">
-                <source n="1" target="../Landsberg_8-1.xml#gba95e33d-e269-4b94-a693-bae4efbe09b8                     ../Landsberg_8-1.xml#ge74f0946-dd64-42db-9e93-dd9b83bec1d0" xml:id="x57e26807-2aa7-4dab-b4ea-215a44a4cf6f"/>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc xml:id="h15b55819-1ec3-4d8d-9918-5220facc5ebd" class="#bw_annotated_transcript #bw_module4">
-            <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="xec62d10a-94ee-4cd1-936b-1e5db47e226a">
-                <application isodate="2024-6-3T07:22:48Z" version="20220500" xml:id="xcf193475-ac2f-4b76-b044-690e968894fd">
-                    <name type="operating-system" xml:id="x8fc934e4-24ba-4c03-b719-82976c6e3b78">
-                        Mac OS X Mountain Lion
-                    </name>
-                </application>
-                <application type="plugin" version="4.1.0" xml:id="x1b2939b8-fb05-4dae-b19d-dc6738d569ed">
-                    <name xml:id="x4443454a-98e9-4f46-8328-36f4d07d8eaf">
-                        Sibelius to MEI 4 Exporter (4.1.0)
-                    </name>
-                </application>
-            </appInfo>
-            <classDecls xml:id="h9481da12-bc4c-42fa-b2e9-9ecd3325c3a8">
-                <taxonomy xml:id="h1f1eeefe-96f6-4367-aa17-7d58ae21f64a" label="availableTaxonomies">
-                    <category xml:id="document_type"/>
-                    <category xml:id="bw_observation_type"/>
-                    <category xml:id="bw_implementation_completeness"/>
-                    <!--<category xml:id="bw_monitum_category"/>
+   <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="x59c64b7d-e799-43cd-9f20-3184ab19f88d">
+      <fileDesc xml:id="ha0f112e3-b71b-45af-b4b9-e5a1ab24c7d9">
+         <titleStmt xml:id="h3745f6c4-6abe-4b1f-83c9-53bbc9f00503">
+            <title xml:id="hac441280-c38d-4dc4-9ce5-d1ed7abc4e4a"> Beethoven, Ludwig van: Sinfonien. Skizzen; d-Moll; op. 125[cover title, by Anton Gräffer:] Notirungsbuch | O | 36 </title>
+            <respStmt><persName role="cmp">Beethoven, Ludwig van</persName></respStmt>
+            <editor xml:id="hd1a3a8cc-aaf0-4e68-93c1-d7e6b0627df0">
+               <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="xd62f56f3-24f7-4548-ae91-2eaffde2aaf7"> Beethovens Werkstatt </corpName>
+            </editor>
+            <funder xml:id="hcedd0c48-3c43-4aa0-9c3f-725a4a7f6794">
+               <corpName auth.uri="http://www.adwmainz.de/" xml:id="x0f8eea2f-7203-4264-a2d9-a498d59877f8"> Akademie der Wissenschaften und der Literatur Mainz </corpName>
+            </funder>
+         </titleStmt>
+         <pubStmt xml:id="hddff7159-ecea-470a-8c6e-4af3065ccc2e"/>
+         <seriesStmt xml:id="h125a03c8-e130-4c36-aa1a-d216f5e3a69e">
+            <title xml:id="h1f8a7305-d023-409a-ac6f-dadbed700c39" xml:lang="de" level="s"> Skizzenbuchedition </title>
+            <identifier xml:id="h20be8996-ad48-43fa-bb6e-461af4216747" auth.uri="https://beethovens-werkstatt.de/modul-4/"> sk </identifier>
+         </seriesStmt>
+         <sourceDesc xml:id="ha8eb3d2d-84a0-4ad6-92fe-9f5bf4afbd9d">
+            <source n="1" target="../Landsberg_8-1.xml#gba95e33d-e269-4b94-a693-bae4efbe09b8                     ../Landsberg_8-1.xml#ge74f0946-dd64-42db-9e93-dd9b83bec1d0" xml:id="x57e26807-2aa7-4dab-b4ea-215a44a4cf6f"/>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc xml:id="h15b55819-1ec3-4d8d-9918-5220facc5ebd" class="#bw_annotated_transcript #bw_module4">
+         <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="xec62d10a-94ee-4cd1-936b-1e5db47e226a">
+            <application isodate="2024-6-3T07:22:48Z" version="20220500" xml:id="xcf193475-ac2f-4b76-b044-690e968894fd">
+               <name type="operating-system" xml:id="x8fc934e4-24ba-4c03-b719-82976c6e3b78"> Mac OS X Mountain Lion </name>
+            </application>
+            <application type="plugin" version="4.1.0" xml:id="x1b2939b8-fb05-4dae-b19d-dc6738d569ed">
+               <name xml:id="x4443454a-98e9-4f46-8328-36f4d07d8eaf"> Sibelius to MEI 4 Exporter (4.1.0) </name>
+            </application>
+         </appInfo>
+         <classDecls xml:id="h9481da12-bc4c-42fa-b2e9-9ecd3325c3a8">
+            <taxonomy xml:id="h1f1eeefe-96f6-4367-aa17-7d58ae21f64a" label="availableTaxonomies">
+               <category xml:id="document_type"/>
+               <category xml:id="bw_observation_type"/>
+               <category xml:id="bw_implementation_completeness"/>
+               <!--<category xml:id="bw_monitum_category"/>
                     -->
                     <category xml:id="bw_file_type"/>
                     <category xml:id="bw_monitum_comment"/>

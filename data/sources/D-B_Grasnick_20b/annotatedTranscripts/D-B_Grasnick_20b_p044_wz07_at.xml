@@ -2,60 +2,42 @@
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:svg="http://www.w3.org/2000/svg" meiversion="6.0+beethovensWerkstatt" xml:id="a338fd1c2-d36a-418c-a72c-f2e17436057f">
-    <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xf0d3620f-5229-4fdc-9f93-74f70eeb3243">
-        <fileDesc xml:id="hdf31b815-9b61-4de6-bb70-7f551bf77248">
-            <titleStmt xml:id="hc57c8064-f838-4202-866b-dcc36b326aa0">
-                <title xml:id="he608dc1d-8330-43a2-b067-09810a049b5f">
-                    Beethoven, Ludwig van: Skizzen[cover title, by Anton Gräffer:] Notirungen | U | [original "30", changed into:] 20.
-                </title>
-                <composer xml:id="hf8507267-730d-4ea8-bad0-8cd533bdd4cc">
-                    <persName xml:id="h408bd224-6d13-4168-be18-1df655520faa">
-                        Beethoven, Ludwig van
-                    </persName>
-                </composer>
-                <editor xml:id="h6e7997db-fba1-4442-b48c-edb4f42e41a5">
-                    <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x58b5932a-a5ab-4105-af69-9a4d215a3347">
-                        Beethovens Werkstatt
-                    </corpName>
-                </editor>
-                <funder xml:id="hbdeb8b56-7b38-4825-afcd-1df6882ba9a7">
-                    <corpName auth.uri="http://www.adwmainz.de/" xml:id="xcecdf727-c06e-4e28-82b9-46fbfaea739c">
-                        Akademie der Wissenschaften und der Literatur Mainz
-                    </corpName>
-                </funder>
-            </titleStmt>
-            <pubStmt xml:id="h7451f5b8-02ce-4961-84ca-e18f055fb009"/>
-            <seriesStmt xml:id="hba937605-8e28-4c0f-acc3-2c31c5f50c62">
-                <title xml:id="hed20ff83-40b8-49b4-8236-f6af6acbfb33" xml:lang="de" level="s">
-                    Skizzenbuchedition
-                </title>
-                <identifier xml:id="h9baaeae2-f24d-4035-8130-09c7e121ce42" auth.uri="https://beethovens-werkstatt.de/modul-4/">
-                    sk
-                </identifier>
-            </seriesStmt>
-            <sourceDesc xml:id="he200e8cb-9be2-468c-9beb-7af7db186748">
-                <source n="1" target="../D-B_Grasnick_20b.xml#g5000f0fe-a712-4fb2-9f9a-e657b4e37f4c" xml:id="x3ad1e06e-58de-495c-a1aa-44135688f097"/>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc xml:id="h7967d74f-a4ff-457e-acdb-fa30d46451a1" class="#bw_annotated_transcript #bw_module4">
-            <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x6ade0323-c121-4da3-90c3-57d307edcda0">
-                <application isodate="2024-4-17T15:16:13Z" version="20210200" xml:id="x7041e19c-be93-4f16-a322-8a1cd8fe5529">
-                    <name type="operating-system" xml:id="x33556728-064c-4b27-8462-d01045ed0d60">
-                        Mac OS X Mountain Lion
-                    </name>
-                </application>
-                <application type="plugin" version="4.1.0" xml:id="x52aefe67-70e6-499e-9717-bc7bdb9acc4e">
-                    <name xml:id="x106ed37a-4b70-477f-b0d2-340da53d53d6">
-                        Sibelius to MEI 4 Exporter (4.1.0)
-                    </name>
-                </application>
-            </appInfo>
-            <classDecls xml:id="h42a554b6-1c99-443f-a5c5-964c3f302466">
-                <taxonomy xml:id="h702194bf-f4af-40a8-8f7e-58cfcd8dd237" label="availableTaxonomies">
-                    <category xml:id="document_type"/>
-                    <category xml:id="bw_observation_type"/>
-                    <category xml:id="bw_implementation_completeness"/>
-                    <!--<category xml:id="bw_monitum_category"/>
+   <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="xf0d3620f-5229-4fdc-9f93-74f70eeb3243">
+      <fileDesc xml:id="hdf31b815-9b61-4de6-bb70-7f551bf77248">
+         <titleStmt xml:id="hc57c8064-f838-4202-866b-dcc36b326aa0">
+            <title xml:id="he608dc1d-8330-43a2-b067-09810a049b5f"> Beethoven, Ludwig van: Skizzen[cover title, by Anton Gräffer:] Notirungen | U | [original "30", changed into:] 20. </title>
+            <respStmt><persName role="cmp">Beethoven, Ludwig van</persName></respStmt>
+            <editor xml:id="h6e7997db-fba1-4442-b48c-edb4f42e41a5">
+               <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x58b5932a-a5ab-4105-af69-9a4d215a3347"> Beethovens Werkstatt </corpName>
+            </editor>
+            <funder xml:id="hbdeb8b56-7b38-4825-afcd-1df6882ba9a7">
+               <corpName auth.uri="http://www.adwmainz.de/" xml:id="xcecdf727-c06e-4e28-82b9-46fbfaea739c"> Akademie der Wissenschaften und der Literatur Mainz </corpName>
+            </funder>
+         </titleStmt>
+         <pubStmt xml:id="h7451f5b8-02ce-4961-84ca-e18f055fb009"/>
+         <seriesStmt xml:id="hba937605-8e28-4c0f-acc3-2c31c5f50c62">
+            <title xml:id="hed20ff83-40b8-49b4-8236-f6af6acbfb33" xml:lang="de" level="s"> Skizzenbuchedition </title>
+            <identifier xml:id="h9baaeae2-f24d-4035-8130-09c7e121ce42" auth.uri="https://beethovens-werkstatt.de/modul-4/"> sk </identifier>
+         </seriesStmt>
+         <sourceDesc xml:id="he200e8cb-9be2-468c-9beb-7af7db186748">
+            <source n="1" target="../D-B_Grasnick_20b.xml#g5000f0fe-a712-4fb2-9f9a-e657b4e37f4c" xml:id="x3ad1e06e-58de-495c-a1aa-44135688f097"/>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc xml:id="h7967d74f-a4ff-457e-acdb-fa30d46451a1" class="#bw_annotated_transcript #bw_module4">
+         <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x6ade0323-c121-4da3-90c3-57d307edcda0">
+            <application isodate="2024-4-17T15:16:13Z" version="20210200" xml:id="x7041e19c-be93-4f16-a322-8a1cd8fe5529">
+               <name type="operating-system" xml:id="x33556728-064c-4b27-8462-d01045ed0d60"> Mac OS X Mountain Lion </name>
+            </application>
+            <application type="plugin" version="4.1.0" xml:id="x52aefe67-70e6-499e-9717-bc7bdb9acc4e">
+               <name xml:id="x106ed37a-4b70-477f-b0d2-340da53d53d6"> Sibelius to MEI 4 Exporter (4.1.0) </name>
+            </application>
+         </appInfo>
+         <classDecls xml:id="h42a554b6-1c99-443f-a5c5-964c3f302466">
+            <taxonomy xml:id="h702194bf-f4af-40a8-8f7e-58cfcd8dd237" label="availableTaxonomies">
+               <category xml:id="document_type"/>
+               <category xml:id="bw_observation_type"/>
+               <category xml:id="bw_implementation_completeness"/>
+               <!--<category xml:id="bw_monitum_category"/>
                     -->
                     <category xml:id="bw_file_type"/>
                     <category xml:id="bw_monitum_comment"/>
