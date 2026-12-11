@@ -2,42 +2,60 @@
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../../../../rng/bw_annotatedTranscriptions.odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:svg="http://www.w3.org/2000/svg" meiversion="6.0+beethovensWerkstatt" xml:id="ad5882314-ec00-45bc-8adc-bf93b5946b56">
-   <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="x4e2fd47d-1c56-40d6-9f39-6f6cac5c87ac">
-      <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
-         <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
-            <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32"> Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph </title>
-            <respStmt><persName role="cmp">Beethoven, Ludwig van</persName></respStmt>
-            <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
-               <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x9b6d4efe-3c4e-4c63-8978-799ea199915d"> Beethovens Werkstatt </corpName>
-            </editor>
-            <funder xml:id="h83b6b6bb-4ef1-4ee7-bdec-22342a29e1c3">
-               <corpName auth.uri="http://www.adwmainz.de/" xml:id="xd948c00e-19d6-4b57-a934-9606c997463e"> Akademie der Wissenschaften und der Literatur Mainz </corpName>
-            </funder>
-         </titleStmt>
-         <pubStmt xml:id="h294f85c0-11e1-41b4-9bb4-a8d4c17349d9"/>
-         <seriesStmt xml:id="heade4bc7-dd1b-47ec-8e8b-cddca999ce6f">
-            <title xml:id="h08da2d6d-1c26-412e-84d9-fc521e012832" xml:lang="de" level="s"> Skizzenbuchedition </title>
-            <identifier xml:id="hd07558e4-9889-4a36-b226-2962b3ce8148" auth.uri="https://beethovens-werkstatt.de/modul-4/"> sk </identifier>
-         </seriesStmt>
-         <sourceDesc xml:id="hc0d98380-92d0-4497-bcb0-d9a53f93fb14">
-            <source n="1" target="../D-BNba_MH_60_Engelmann.xml#g18f02cc3-24a8-41a2-8690-46f4cc5b80db                                          ../D-BNba_MH_60_Engelmann.xml#g7e5a8579-f83e-432f-84f1-e86674fea6af" xml:id="x3ce58501-c6b6-42b2-afc1-37eda409f119"/>
-         </sourceDesc>
-      </fileDesc>
-      <encodingDesc xml:id="he79fbe6c-afbd-4e16-83b5-aadad31a80b0" class="#bw_annotated_transcript #bw_module4">
-         <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x1fbfe81d-0730-44f1-ae7f-e60e3dbfd013">
-            <application isodate="2024-4-19T10:00:38Z" version="20220500" xml:id="xcdfb06ae-e21a-4f6a-b4f3-ed6533b438dc">
-               <name type="operating-system" xml:id="x4db2867d-35e1-4d2e-b3d0-2b18467184f5"> Mac OS X Mountain Lion </name>
-            </application>
-            <application type="plugin" version="4.1.0" xml:id="x5622967e-432f-4f95-baaa-f7a07c64c14b">
-               <name xml:id="x694d0ee6-8ad1-41cd-b215-0702c7157de3"> Sibelius to MEI 4 Exporter (4.1.0) </name>
-            </application>
-         </appInfo>
-         <classDecls xml:id="h849ed650-b94a-458f-8e9a-bc6dd77bd292">
-            <taxonomy xml:id="h13a215b6-5d06-446d-8535-29140e2b7dfb" label="availableTaxonomies">
-               <category xml:id="document_type"/>
-               <category xml:id="bw_observation_type"/>
-               <category xml:id="bw_implementation_completeness"/>
-               <!--<category xml:id="bw_monitum_category"/>
+    <meiHead meiversion="6.0+beethovensWerkstatt" xml:id="x4e2fd47d-1c56-40d6-9f39-6f6cac5c87ac">
+        <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
+            <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
+                <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">
+                    Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph
+                </title>
+                <respStmt>
+                    <persName role="cmp">
+                        Beethoven, Ludwig van
+                    </persName>
+                </respStmt>
+                <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
+                    <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x9b6d4efe-3c4e-4c63-8978-799ea199915d">
+                        Beethovens Werkstatt
+                    </corpName>
+                </editor>
+                <funder xml:id="h83b6b6bb-4ef1-4ee7-bdec-22342a29e1c3">
+                    <corpName auth.uri="http://www.adwmainz.de/" xml:id="xd948c00e-19d6-4b57-a934-9606c997463e">
+                        Akademie der Wissenschaften und der Literatur Mainz
+                    </corpName>
+                </funder>
+            </titleStmt>
+            <pubStmt xml:id="h294f85c0-11e1-41b4-9bb4-a8d4c17349d9"/>
+            <seriesStmt xml:id="heade4bc7-dd1b-47ec-8e8b-cddca999ce6f">
+                <title xml:id="h08da2d6d-1c26-412e-84d9-fc521e012832" xml:lang="de" level="s">
+                    Skizzenbuchedition
+                </title>
+                <identifier xml:id="hd07558e4-9889-4a36-b226-2962b3ce8148" auth.uri="https://beethovens-werkstatt.de/modul-4/">
+                    sk
+                </identifier>
+            </seriesStmt>
+            <sourceDesc xml:id="hc0d98380-92d0-4497-bcb0-d9a53f93fb14">
+                <source n="1" target="../D-BNba_MH_60_Engelmann.xml#g18f02cc3-24a8-41a2-8690-46f4cc5b80db                                          ../D-BNba_MH_60_Engelmann.xml#g7e5a8579-f83e-432f-84f1-e86674fea6af" xml:id="x3ce58501-c6b6-42b2-afc1-37eda409f119"/>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc xml:id="he79fbe6c-afbd-4e16-83b5-aadad31a80b0" class="#bw_annotated_transcript #bw_module4">
+            <appInfo xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="x1fbfe81d-0730-44f1-ae7f-e60e3dbfd013">
+                <application isodate="2024-4-19T10:00:38Z" version="20220500" xml:id="xcdfb06ae-e21a-4f6a-b4f3-ed6533b438dc">
+                    <name type="operating-system" xml:id="x4db2867d-35e1-4d2e-b3d0-2b18467184f5">
+                        Mac OS X Mountain Lion
+                    </name>
+                </application>
+                <application type="plugin" version="4.1.0" xml:id="x5622967e-432f-4f95-baaa-f7a07c64c14b">
+                    <name xml:id="x694d0ee6-8ad1-41cd-b215-0702c7157de3">
+                        Sibelius to MEI 4 Exporter (4.1.0)
+                    </name>
+                </application>
+            </appInfo>
+            <classDecls xml:id="h849ed650-b94a-458f-8e9a-bc6dd77bd292">
+                <taxonomy xml:id="h13a215b6-5d06-446d-8535-29140e2b7dfb" label="availableTaxonomies">
+                    <category xml:id="document_type"/>
+                    <category xml:id="bw_observation_type"/>
+                    <category xml:id="bw_implementation_completeness"/>
+                    <!--<category xml:id="bw_monitum_category"/>
                     -->
                     <category xml:id="bw_file_type"/>
                     <category xml:id="bw_monitum_comment"/>
@@ -799,7 +817,7 @@
                             </staff>
                             <staff xml:id="x90f7046f-ab13-4bc3-be27-999e94d881e8" n="2">
                                 <layer xml:id="x0ce5589e-f4eb-4f8f-a4be-4bd6c7c20e19" n="1">
-                                    <beam xml:id="xe0c123d2-dcaf-4c8a-b83d-a5e322ac0572" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b0b2f89a0-0675-47b0-93f4-fdcf95e9bf0a ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b69b28623-b283-452c-a8c9-cca2e8a976bd ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b91dd71af-a2b0-4643-ad70-3be178db81b6 ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b64e199ff-cc44-4d05-be5b-b492df28cde9">
+                                    <beam xml:id="xe0c123d2-dcaf-4c8a-b83d-a5e322ac0572" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b0b2f89a0-0675-47b0-93f4-fdcf95e9bf0a ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b69b28623-b283-452c-a8c9-cca2e8a976bd ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#b64e199ff-cc44-4d05-be5b-b492df28cde9">
                                         <note xml:id="xa33e15d0-3b1b-4ca6-898f-ea102df733f7" dur="16" oct="2" pname="f" stem.dir="down" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#d513ca5ff-e858-4080-81ae-eaa7226e76ce"/>
                                         <note xml:id="x798c2b9f-95bf-48da-b06a-027c36f3a7cf" dur="16" oct="2" pname="e" stem.dir="down" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#dd796a0b8-3730-4f2f-9740-ac3c262429b3">
                                             <accid xml:id="x3f83a6c1-6762-4c9f-b532-0ba8b0bd7793" accid="n" func="caution" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz05_dt.xml#d7d6de1c3-2528-4597-9dfe-ee7975914d44"/>
